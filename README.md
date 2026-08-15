@@ -1,1 +1,1 @@
-# kinroku-support
+# kinlog-support
